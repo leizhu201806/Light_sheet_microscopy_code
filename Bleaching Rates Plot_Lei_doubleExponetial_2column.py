@@ -665,7 +665,7 @@ ax1 = plt.gca()
 
 # Add zoomed inset
 x1, x2, y1, y2 = 3*4*factor, 3*7*factor, 0.30, 0.55
-axins = inset_axes(ax1, width="70%", height="70%", loc='upper left', bbox_to_anchor=(0.25, 0.35, 0.47, 0.47), bbox_transform=ax1.transAxes)
+axins = inset_axes(ax1, width="70%", height="70%", loc='upper left', bbox_to_anchor=(0.25, 0.45, 0.47, 0.47), bbox_transform=ax1.transAxes)
 
 
 for i, label in enumerate(test_name_pool):

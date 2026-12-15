@@ -93,17 +93,17 @@ offset3 = 2.0  # Offset for the third profile
 
 # Plot the original, profile_2, and profile_3 in the same figure but with different heights
 plt.figure(figsize=(5, 4.0))
-plt.plot(time, delta_F_F1 + 0, linewidth=2, label='Cell 1')  # Profile 1 (original)
-plt.plot(time, delta_F_F14 + 1, linewidth=2, label='Cell 2')  # Profile 3 (with offset)
-plt.plot(time, delta_F_F4 + 2, linewidth=2, label='Cell 3')  # Profile 1 (original)
-plt.plot(time, delta_F_F5 + 3, linewidth=2, label='Cell 4')  # Profile 2 (with offset)
-plt.plot(time, delta_F_F6 + 4, linewidth=2, label='Cell 5')  # Profile 3 (with offset)
-plt.plot(time, delta_F_F3 + 5, linewidth=2, label='Cell 6')  # Profile 3 (with offset)
-plt.plot(time, delta_F_F12 + 6, linewidth=2, label='Cell 7')  # Profile 3 (with offset)
-plt.plot(time, delta_F_F13 + 7, linewidth=2, label='Cell 8')  # Profile 3 (with offset)
+plt.plot(time, delta_F_F1 + 9, linewidth=2, label='Cell 1')  # Profile 1 (original)
+plt.plot(time, delta_F_F14 + 8, linewidth=2, label='Cell 2')  # Profile 3 (with offset)
+plt.plot(time, delta_F_F4 + 7, linewidth=2, label='Cell 3')  # Profile 1 (original)
+plt.plot(time, delta_F_F5 + 6, linewidth=2, label='Cell 4')  # Profile 2 (with offset)
+plt.plot(time, delta_F_F6 + 5, linewidth=2, label='Cell 5')  # Profile 3 (with offset)
+plt.plot(time, delta_F_F3 + 4, linewidth=2, label='Cell 6')  # Profile 3 (with offset)
+plt.plot(time, delta_F_F12 + 3, linewidth=2, label='Cell 7')  # Profile 3 (with offset)
+plt.plot(time, delta_F_F13 + 2, linewidth=2, label='Cell 8')  # Profile 3 (with offset)
 
-plt.plot(time, delta_F_F2 + 8, linewidth=2, label='ROI 1')  # Profile 2 (with offset)
-plt.plot(time, delta_F_F7 + 9, linewidth=2, label='ROI 2')  # Profile 3 (with offset)
+plt.plot(time, delta_F_F2 + 1, linewidth=2, label='ROI 1')  # Profile 2 (with offset)
+plt.plot(time, delta_F_F7 + 0, linewidth=2, label='ROI 2')  # Profile 3 (with offset)
 
 
 # Change the font size of the ticks
